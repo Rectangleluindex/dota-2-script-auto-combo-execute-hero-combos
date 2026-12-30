@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rectangleluindex.github.io/dota-2-script-auto-combo-execute-hero-combos/sitemap.xml
